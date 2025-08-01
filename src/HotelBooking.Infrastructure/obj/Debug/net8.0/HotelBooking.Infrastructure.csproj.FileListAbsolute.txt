@@ -1,0 +1,15 @@
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\bin\Debug\net8.0\HotelBooking.Infrastructure.deps.json
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\bin\Debug\net8.0\HotelBooking.Infrastructure.dll
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\bin\Debug\net8.0\HotelBooking.Infrastructure.pdb
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\bin\Debug\net8.0\HotelBooking.Domain.dll
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\bin\Debug\net8.0\HotelBooking.Domain.pdb
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.AssemblyInfo.cs
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.csproj.CopyComplete
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.dll
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\refint\HotelBooking.Infrastructure.dll
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\HotelBooking.Infrastructure.pdb
+C:\Users\pedra\Documents\git\successful\src\HotelBooking.Infrastructure\obj\Debug\net8.0\ref\HotelBooking.Infrastructure.dll
